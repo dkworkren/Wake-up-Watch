@@ -21,6 +21,10 @@ The product itself looks more like a watch that why I named it Wake up Watch ins
 - set your timer
 - start it and take a nap
 
+## Libraries used
+- 
+- 
+
 Documentations
 <img width="1273" height="489" alt="Wake up Watch (3)" src="https://github.com/user-attachments/assets/95d32f27-90d4-4f93-934f-5e47dde6923f" />
 <img width="1273" height="489" alt="Wake up Watch (2)" src="https://github.com/user-attachments/assets/2e12fed7-09f3-4d0c-8409-d105e7f3e5bd" />
